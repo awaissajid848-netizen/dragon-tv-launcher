@@ -1,0 +1,6 @@
+{
+  "name": "Dragon TV Launcher",
+  "description": "Ultra-lightweight pure native Java Android TV launcher designed for minimal RAM usage, remote-control navigation, SmartTube launching, real display mode inspection, and safe app cleanup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

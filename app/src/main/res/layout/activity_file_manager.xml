@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/tv_black"
+    android:orientation="vertical"
+    android:paddingLeft="24dp"
+    android:paddingTop="18dp"
+    android:paddingRight="24dp"
+    android:paddingBottom="14dp">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_fm_back"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_action_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:minWidth="88dp"
+            android:minHeight="48dp"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:text="@string/action_back"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="16dp"
+            android:layout_weight="1"
+            android:text="@string/fm_screen_title"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_fm_external"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_action_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="48dp"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:text="@string/fm_open_system_app"
+            android:textColor="@color/tv_text_secondary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btn_fm_refresh"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginLeft="10dp"
+            android:background="@drawable/bg_action_button"
+            android:clickable="true"
+            android:focusable="true"
+            android:minHeight="48dp"
+            android:paddingLeft="14dp"
+            android:paddingRight="14dp"
+            android:text="@string/action_refresh"
+            android:textColor="@color/tv_text_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tv_fm_path"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_info_panel"
+        android:ellipsize="middle"
+        android:paddingLeft="14dp"
+        android:paddingTop="8dp"
+        android:paddingRight="14dp"
+        android:paddingBottom="8dp"
+        android:singleLine="true"
+        android:text="@string/fm_roots_header"
+        android:textColor="@color/tv_text_secondary"
+        android:textSize="12sp" />
+
+    <ListView
+        android:id="@+id/list_fm_files"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="10dp"
+        android:layout_weight="1"
+        android:cacheColorHint="@color/tv_black"
+        android:divider="@color/tv_black"
+        android:dividerHeight="6dp"
+        android:listSelector="@android:color/transparent"
+        android:scrollbars="vertical" />
+
+    <TextView
+        android:id="@+id/tv_fm_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="@string/fm_folder_empty"
+        android:textColor="@color/tv_text_muted"
+        android:textSize="14sp"
+        android:visibility="gone" />
+</LinearLayout>

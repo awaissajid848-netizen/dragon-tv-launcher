@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App identity -->
+    <string name="app_name">Dragon TV Launcher</string>
+    <string name="brand_wordmark">DRAGON TV</string>
+    <string name="brand_subtitle">DEDICATED SMARTTUBE LAUNCHER</string>
+    <string name="brand_subtitle_tv">SMARTTUBE  •  USB  •  TV INPUTS</string>
+
+    <!-- Primary Home Screen -->
+    <string name="smarttube_title">SMARTTUBE</string>
+    <string name="smarttube_ready_hint">Press OK to launch</string>
+    <string name="smarttube_missing_title">SmartTube not installed</string>
+    <string name="smarttube_missing_hint">Install via USB or press MENU to configure</string>
+    <string name="smarttube_no_launch_intent">Package found without a launchable TV activity</string>
+    <string name="smarttube_launch_failed">Unable to launch SmartTube: %1$s</string>
+    <string name="smarttube_icon_desc">SmartTube launch icon</string>
+    <string name="dragon_logo_desc">Dragon TV Launcher logo</string>
+
+    <!-- TV Input Sources Sidebar -->
+    <string name="sources_header">SOURCES</string>
+    <string name="source_hdmi1">○  HDMI 1</string>
+    <string name="source_hdmi2">○  HDMI 2</string>
+    <string name="source_hdmi3">○  HDMI 3</string>
+    <string name="source_vga">○  VGA</string>
+    <string name="source_av1">○  AV 1</string>
+    <string name="source_av2">○  AV 2</string>
+    <string name="source_av3">○  AV 3</string>
+    <string name="source_unavailable_title">%1$s Input Switch</string>
+    <string name="source_bind_button">Bind TV App</string>
+    <string name="source_bind_title">Bind Package for %1$s</string>
+    <string name="source_bind_hint">Enter your TV built-in Source/Input app package name (leave blank to auto-detect)</string>
+    <string name="source_bind_saved">%1$s bound to %2$s</string>
+    <string name="source_bind_cleared">%1$s reset to automatic detection</string>
+
+    <!-- File Manager -->
+    <string name="fm_tile_title">FILE MANAGER</string>
+    <string name="fm_tile_subtitle">USB &amp; Local Storage</string>
+    <string name="fm_icon_desc">USB and file manager folder icon</string>
+    <string name="fm_screen_title">USB &amp; FILE MANAGER</string>
+    <string name="fm_roots_header">Select a USB drive or internal storage</string>
+    <string name="fm_no_storage">No readable storage or USB drive detected. Plug in a FAT32 USB drive and press REFRESH.</string>
+    <string name="fm_folder_empty">This folder is empty.</string>
+    <string name="fm_file_missing">File is no longer available.</string>
+    <string name="fm_open_system_app">SYSTEM FILES</string>
+    <string name="fm_no_external_app">No external file manager app found on this TV.</string>
+
+    <!-- Secondary Home Controls -->
+    <string name="action_display">DISPLAY</string>
+    <string name="action_boost">BOOST RAM</string>
+    <string name="action_cleanup">CLEANUP</string>
+    <string name="action_configure_pkg">PACKAGE</string>
+    <string name="action_open_system_settings">TV Settings</string>
+    <string name="action_back">BACK</string>
+    <string name="action_refresh">REFRESH</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save</string>
+    <string name="action_reset_default">Auto-Detect</string>
+    <string name="action_open_system_display">System Display Settings</string>
+    <string name="action_restore_original">Restore Original Mode</string>
+    <string name="action_adb_info">Root / ADB Info</string>
+    <string name="action_uninstall">Uninstall</string>
+    <string name="action_app_info">Open App Info</string>
+    <string name="action_restore_guide">Restore Guide</string>
+    <string name="action_home_settings">Default Launcher Settings</string>
+
+    <!-- Boost Result -->
+    <string name="boost_result_message">Cleared %1$d optional background apps • Freed ~%2$d MB (%3$d MB free now)</string>
+
+    <!-- Menu Dialog -->
+    <string name="menu_title">Dragon TV Menu</string>
+    <string name="menu_turbo_boost">Boost RAM (Close Background Apps)</string>
+    <string name="menu_display_modes">Display Mode Settings</string>
+    <string name="menu_system_cleanup">Safe System Cleanup</string>
+    <string name="menu_smarttube_pkg">Configure SmartTube Package</string>
+    <string name="menu_compat_report">Android 4.0 Compatibility Report</string>
+    <string name="menu_default_launcher">Default Launcher Settings</string>
+    <string name="menu_refresh_info">Refresh System Info</string>
+
+    <!-- SmartTube Package Config -->
+    <string name="pkg_dialog_title">SmartTube Package ID</string>
+    <string name="pkg_dialog_hint">Leave blank for automatic scan (e.g. org.smarttube.stable)</string>
+    <string name="pkg_saved_custom">Saved custom package: %1$s</string>
+    <string name="pkg_saved_auto">Package detection reset to automatic scan</string>
+
+    <!-- System Info Strip -->
+    <string name="sys_wifi_connected">Wi-Fi Connected</string>
+    <string name="sys_wifi_ssid">Wi-Fi: %1$s</string>
+    <string name="sys_ethernet_connected">Ethernet Connected</string>
+    <string name="sys_network_other">Connected</string>
+    <string name="sys_network_offline">Offline</string>
+    <string name="sys_unknown">Unknown</string>
+    <string name="sys_hint_remote">D-PAD • OK • MENU</string>
+
+    <!-- Display Settings Screen -->
+    <string name="display_screen_title">DISPLAY MODES</string>
+    <string name="display_current_header">ACTIVE DISPLAY OUTPUT</string>
+    <string name="display_original_label">Saved Original: %1$s</string>
+    <string name="display_modes_header">HARDWARE REPORTED MODES</string>
+    <string name="display_props_header">SYSTEM DISPLAY PROPERTIES</string>
+    <string name="display_no_native_switch">Read-only mode: this Android version or firmware does not allow normal apps to switch global HDMI/panel resolution.</string>
+    <string name="display_applied_verified">Display mode applied and verified: %1$s</string>
+    <string name="display_apply_unverified">Requested mode %1$s, but the system kept %2$s (firmware locked).</string>
+    <string name="display_apply_unsupported">Cannot change resolution directly: %1$s</string>
+    <string name="display_restore_done">Restored default display mode request. Active: %1$s</string>
+    <string name="display_settings_unavailable">System display settings activity is not available on this TV.</string>
+    <string name="display_adb_dialog_title">System-Level Resolution Control</string>
+    <string name="display_adb_dialog_body">Standard launchers cannot alter global HDMI output resolution without privileged permissions (WRITE_SECURE_SETTINGS, vendor TV SDK, or root).\n\nOn Android 4.3+ (API 18+) via ADB:\n  wm size 1280x720\n  wm size 1920x1080\n  wm size reset\n\nOn Android 4.0–4.2, use the TV manufacturer Settings menu.</string>
+    <string name="display_mode_current_badge">ACTIVE</string>
+    <string name="display_mode_window_note">Window request (API 23+)</string>
+    <string name="display_mode_readonly_note">Reported active only</string>
+
+    <!-- Cleanup Screen -->
+    <string name="cleanup_screen_title">SAFE SYSTEM CLEANUP</string>
+    <string name="cleanup_subtitle">Non-root inspector. System packages are never disabled silently.</string>
+    <string name="cleanup_tab_optional">Optional (%1$d)</string>
+    <string name="cleanup_tab_system">System (%1$d)</string>
+    <string name="cleanup_tab_protected">Protected (%1$d)</string>
+    <string name="cleanup_empty">No apps in this category.</string>
+    <string name="cleanup_confirm_title">Confirm App Action</string>
+    <string name="cleanup_protected_badge">PROTECTED</string>
+    <string name="cleanup_disabled_badge">DISABLED</string>
+    <string name="cleanup_user_badge">USER</string>
+    <string name="cleanup_sys_badge">SYSTEM</string>
+    <string name="cleanup_uninstall_confirm">Android will open its uninstall confirmation dialog for %1$s (%2$s). Continue?</string>
+    <string name="cleanup_app_info_unavailable">Cannot open App Info settings on this device.</string>
+    <string name="cleanup_uninstall_unavailable">Cannot open Uninstall dialog for this package.</string>
+    <string name="cleanup_restore_title">How to Restore Apps</string>
+    <string name="cleanup_restore_body">Disabled apps can be restored from:\n1. Android Settings → Apps → Disabled\n2. Select the app → Enable\n\nVia ADB (if re-enabling manually):\n  adb shell pm enable &lt;package_name&gt;\n\nUninstalled user apps must be reinstalled from their original APK source.</string>
+
+    <!-- Compatibility Report Dialog -->
+    <string name="compat_dialog_title">Compatibility Report</string>
+    <string name="default_launcher_unavailable">Home launcher settings are not exposed by this TV firmware. Press HOME and select Dragon TV Launcher when prompted.</string>
+</resources>
